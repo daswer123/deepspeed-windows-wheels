@@ -59,6 +59,9 @@ pip install https://github.com/daswer123/deepspeed-windows-wheels/releases/downl
 pip install https://github.com/daswer123/deepspeed-windows-wheels/releases/download/0.20.4-cu128/deepspeed-0.20.4+cu128-cp312-cp312-win_amd64.whl
 ```
 
+> [!NOTE]
+> Installing with **`uv pip install`**? Because DeepSpeed embeds its git hash in wheel `METADATA`, pass `UV_SKIP_WHEEL_FILENAME_CHECK=1` (e.g. `$env:UV_SKIP_WHEEL_FILENAME_CHECK=1; uv pip install <url>` in PowerShell). Standard `pip install` works without extra flags.
+
 ### DeepSpeed 0.11.2 *(legacy recommended)*
 
 ```bash

@@ -59,6 +59,9 @@ pip install https://github.com/daswer123/deepspeed-windows-wheels/releases/downl
 pip install https://github.com/daswer123/deepspeed-windows-wheels/releases/download/0.20.4-cu128/deepspeed-0.20.4+cu128-cp312-cp312-win_amd64.whl
 ```
 
+> [!NOTE]
+> Ставите через **`uv pip install`**? Поскольку DeepSpeed вшивает git-хэш в `METADATA` колеса, укажите `UV_SKIP_WHEEL_FILENAME_CHECK=1` (в PowerShell: `$env:UV_SKIP_WHEEL_FILENAME_CHECK=1; uv pip install <url>`). Обычный `pip install` работает без дополнительных флагов.
+
 ### DeepSpeed 0.11.2 *(legacy, рекомендуется для CUDA 11.8 / 12.1)*
 
 ```bash
